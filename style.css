@@ -6,7 +6,7 @@
 ========================= */
 
 :root{
-    --bg:#0b1020;
+    --bg:#535457;
     --card:#141b34;
     --primary:#7c3aed;
     --secondary:#06b6d4;
@@ -303,11 +303,11 @@ img{
 ========================= */
 
 .pricing{
-    background:#0f172a;
+    background:#f2f2f2;
 }
 
 .price-card{
-    background:rgba(255,255,255,.04);
+    background:#555;
     border:1px solid var(--border);
     border-radius:25px;
     padding:45px;
@@ -488,7 +488,7 @@ img{
 ========================= */
 
 .contact{
-    background:#0f172a;
+    background:#555;
 }
 
 .form-control{
@@ -515,7 +515,7 @@ img{
 ========================= */
 
 footer{
-    background:#050816;
+    background:#f2f2f2
     border-top:1px solid var(--border);
     padding:60px 0;
     text-align:center;
